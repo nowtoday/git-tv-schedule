@@ -1,8 +1,8 @@
 {
   "version": 1,
-  "generatedAt": "2026-12-05T19:32:54Z",
+  "generatedAt": "2026-12-06T19:31:13Z",
   "updatedAtByDay": {
-    "월": "2026-11-29T19:34:14Z",
+    "월": "2026-12-06T19:31:13Z",
     "화": "2026-12-01T00:23:38Z",
     "수": "2026-12-02T09:30:00Z",
     "목": "2026-12-03T11:43:13Z",
@@ -14,25 +14,9 @@
     {
       "day": "월",
       "time": "00:00",
-      "sheet": "연예오락채널",
-      "channel": "CH W",
-      "title": "사신의 천칭 ~공안분석반~ 6회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": false,
-        "hasSubtitles": false,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 19
-      }
-    },
-    {
-      "day": "월",
-      "time": "00:00",
       "sheet": "종합편성",
       "channel": "JTBC",
-      "title": "냉장고를 부탁해 since 2014 99회",
+      "title": "냉장고를 부탁해 since 2014 100회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -48,7 +32,7 @@
       "time": "00:00",
       "sheet": "종합편성",
       "channel": "TV 조선",
-      "title": "역전의 한방 176회",
+      "title": "인생의 연장전 특별판 91회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -56,7 +40,7 @@
         "hasSubtitles": true,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
-        "ageRating": null
+        "ageRating": 12
       }
     },
     {
@@ -64,7 +48,7 @@
       "time": "00:00",
       "sheet": "종합편성",
       "channel": "채널A",
-      "title": "채널A 시청자 마당 782회",
+      "title": "채널A 시청자 마당 783회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -80,7 +64,7 @@
       "time": "00:05",
       "sheet": "지상파",
       "channel": "KBS2",
-      "title": "대하드라마 문무 6회",
+      "title": "대하드라마 문무 8회",
       "metadata": {
         "videoQuality": "UHD",
         "isLive": false,
@@ -93,10 +77,10 @@
     },
     {
       "day": "월",
-      "time": "00:08",
+      "time": "00:09",
       "sheet": "연예오락채널",
       "channel": "JTBC2",
-      "title": "[최종회-바로 보는 본방]파이널 테이블 12회",
+      "title": "[바로 보는 본방]신의 구슬 2회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -110,89 +94,9 @@
     {
       "day": "월",
       "time": "00:10",
-      "sheet": "종합편성",
-      "channel": "MBN",
-      "title": "열린TV 열린세상 783회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": false,
-        "hasSubtitles": true,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": null
-      }
-    },
-    {
-      "day": "월",
-      "time": "00:15",
-      "sheet": "지상파",
-      "channel": "SBS",
-      "title": "창사특집 대기획 나의 이방인 <3부>",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
-        "hasAudioDescription": true,
-        "hasKoreanSignLanguage": false,
-        "ageRating": null
-      }
-    },
-    {
-      "day": "월",
-      "time": "00:44",
-      "sheet": "연예오락채널",
-      "channel": "E채널",
-      "title": "용감한 형사들 5 31회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": false,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "00:45",
-      "sheet": "연예오락채널",
-      "channel": "KBS joy",
-      "title": "1박 2일 시즌4 352회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": false,
-        "hasSubtitles": true,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "00:50",
-      "sheet": "종합편성",
-      "channel": "TV 조선",
-      "title": "질병의 법칙 특별판 22회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "01:00",
       "sheet": "연예오락채널",
       "channel": "CH W",
-      "title": "일본 야쿠자 전쟁 4회",
+      "title": "사신의 천칭 ~공안분석반~ 8회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -205,10 +109,106 @@
     },
     {
       "day": "월",
+      "time": "00:10",
+      "sheet": "종합편성",
+      "channel": "MBN",
+      "title": "열린TV 열린세상 784회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": false,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": null
+      }
+    },
+    {
+      "day": "월",
+      "time": "00:25",
+      "sheet": "연예오락채널",
+      "channel": "O tvN",
+      "title": "조선 정신과 의사 유세풍 2 10회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
+      "time": "00:25",
+      "sheet": "지상파",
+      "channel": "SBS",
+      "title": "꼬리에 꼬리를 무는 그날 이야기",
+      "metadata": {
+        "videoQuality": "UHD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
+      "time": "00:45",
+      "sheet": "지상파",
+      "channel": "KBS1",
+      "title": "KBS 네트워크 특선 지명수배 [춘천총국]",
+      "metadata": {
+        "videoQuality": "UHD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": null
+      }
+    },
+    {
+      "day": "월",
+      "time": "00:50",
+      "sheet": "종합편성",
+      "channel": "TV 조선",
+      "title": "[TV CHOSUN 메디컬 리포트] 연말 모임 대비, 체중관리법 2회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
+      "time": "00:55",
+      "sheet": "연예오락채널",
+      "channel": "tvN",
+      "title": "놀라운 토요일 445회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
       "time": "01:00",
       "sheet": "지상파",
       "channel": "EBS1",
-      "title": "2026 헬로루키 27회",
+      "title": "2026 헬로루키 28회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -217,6 +217,22 @@
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
         "ageRating": null
+      }
+    },
+    {
+      "day": "월",
+      "time": "01:00",
+      "sheet": "지상파",
+      "channel": "MBC",
+      "title": "라이어 12회",
+      "metadata": {
+        "videoQuality": "UHD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": true,
+        "hasAudioDescription": true,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
       }
     },
     {
@@ -224,7 +240,7 @@
       "time": "01:00",
       "sheet": "종합편성",
       "channel": "채널A",
-      "title": "채널A 스페셜 앤틱 로드쇼 시즌48 13회",
+      "title": "채널A 스페셜 진짜 과학 1회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -237,42 +253,10 @@
     },
     {
       "day": "월",
-      "time": "01:05",
-      "sheet": "지상파",
-      "channel": "EBS1",
-      "title": "2026 헬로루키 27회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": false,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": null
-      }
-    },
-    {
-      "day": "월",
-      "time": "01:10",
-      "sheet": "종합편성",
-      "channel": "MBN",
-      "title": "소나무 스페셜 11회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": false,
-        "hasSubtitles": true,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": null
-      }
-    },
-    {
-      "day": "월",
-      "time": "01:10",
+      "time": "01:00",
       "sheet": "연예오락채널",
       "channel": "코미디TV",
-      "title": "맛있는 녀석들 591회",
+      "title": "오늘부터 운동뚱 67회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -281,6 +265,38 @@
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
         "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
+      "time": "01:10",
+      "sheet": "연예오락채널",
+      "channel": "CH W",
+      "title": "일본 야쿠자 전쟁 9회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": false,
+        "hasSubtitles": false,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 19
+      }
+    },
+    {
+      "day": "월",
+      "time": "01:10",
+      "sheet": "종합편성",
+      "channel": "MBN",
+      "title": "소나무 스페셜 12회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": false,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": null
       }
     },
     {
@@ -301,6 +317,22 @@
     },
     {
       "day": "월",
+      "time": "01:15",
+      "sheet": "연예오락채널",
+      "channel": "E채널",
+      "title": "솔로라서 스페셜 36회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": true,
+        "hasAudioDescription": true,
+        "hasKoreanSignLanguage": true,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
       "time": "01:20",
       "sheet": "지상파",
       "channel": "EBS1",
@@ -317,23 +349,7 @@
     },
     {
       "day": "월",
-      "time": "01:20",
-      "sheet": "연예오락채널",
-      "channel": "O tvN",
-      "title": "불가살 12회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
-        "hasAudioDescription": true,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "01:30",
+      "time": "01:25",
       "sheet": "지상파",
       "channel": "OBS 경인TV",
       "title": "주식학교 주말반",
@@ -349,15 +365,31 @@
     },
     {
       "day": "월",
-      "time": "01:34",
+      "time": "01:30",
       "sheet": "연예오락채널",
       "channel": "JTBC2",
-      "title": "[최신-성시경]냉장고를 부탁해 since 2014 99회",
+      "title": "[연속방송]신의 구슬 2회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
         "isRerun": true,
-        "hasSubtitles": false,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
+      "time": "01:34",
+      "sheet": "연예오락채널",
+      "channel": "MBC every1",
+      "title": "놀면 뭐하니? <95 MBC 서울가요제> 355회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": true,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
         "ageRating": 15
@@ -366,30 +398,14 @@
     {
       "day": "월",
       "time": "01:35",
-      "sheet": "지상파",
-      "channel": "SBS",
-      "title": "꼬리에 꼬리를 무는 그날 이야기",
-      "metadata": {
-        "videoQuality": "UHD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "01:37",
       "sheet": "연예오락채널",
-      "channel": "MBC every1",
-      "title": "놀면 뭐하니? 354회",
+      "channel": "O tvN",
+      "title": "머니게임 1회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
         "isRerun": true,
-        "hasSubtitles": true,
+        "hasSubtitles": false,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
         "ageRating": 15
@@ -400,7 +416,7 @@
       "time": "01:40",
       "sheet": "종합편성",
       "channel": "JTBC",
-      "title": "파이널 테이블 12회",
+      "title": "신의 구슬 2회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -416,7 +432,7 @@
       "time": "01:40",
       "sheet": "종합편성",
       "channel": "TV 조선",
-      "title": "살맛나는 세상 874회",
+      "title": "살맛나는 세상 894회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -429,18 +445,50 @@
     },
     {
       "day": "월",
-      "time": "02:05",
+      "time": "01:45",
       "sheet": "연예오락채널",
-      "channel": "tvN",
-      "title": "무쇠소녀단2 10회",
+      "channel": "KBS joy",
+      "title": "살림하는 남자들 2 485회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
         "isRerun": true,
         "hasSubtitles": true,
         "hasAudioDescription": false,
-        "hasKoreanSignLanguage": true,
+        "hasKoreanSignLanguage": false,
         "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
+      "time": "01:45",
+      "sheet": "연예오락채널",
+      "channel": "코미디TV",
+      "title": "맛있는 녀석들 592회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": false,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
+      "time": "02:00",
+      "sheet": "종합편성",
+      "channel": "채널A",
+      "title": "채널A 스페셜 진짜 과학 2회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": false,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": null
       }
     },
     {
@@ -448,7 +496,7 @@
       "time": "02:10",
       "sheet": "종합편성",
       "channel": "MBN",
-      "title": "[MBN 스페셜 다큐]라스트 캡틴 8회",
+      "title": "[MBN 스페셜 다큐]라스트 캡틴 12회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -461,14 +509,14 @@
     },
     {
       "day": "월",
-      "time": "02:11",
+      "time": "02:19",
       "sheet": "연예오락채널",
       "channel": "E채널",
-      "title": "전현무계획 3 15회",
+      "title": "라디오스타 962회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
-        "isRerun": true,
+        "isRerun": false,
         "hasSubtitles": true,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
@@ -477,10 +525,10 @@
     },
     {
       "day": "월",
-      "time": "02:20",
+      "time": "02:30",
       "sheet": "연예오락채널",
       "channel": "CH W",
-      "title": "일본 솔로 캠핑 55회",
+      "title": "일본 솔로 캠핑 60회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -493,65 +541,17 @@
     },
     {
       "day": "월",
-      "time": "02:20",
-      "sheet": "종합편성",
-      "channel": "채널A",
-      "title": "채널A 스페셜 미스터리 팩트체크 시즌5 11회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": false,
-        "hasSubtitles": true,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "02:35",
+      "time": "02:30",
       "sheet": "연예오락채널",
-      "channel": "KBS joy",
-      "title": "신상출시 편스토랑 347회",
+      "channel": "tvN",
+      "title": "콩콩팡팡 5회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
         "isRerun": true,
         "hasSubtitles": true,
         "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "02:35",
-      "sheet": "연예오락채널",
-      "channel": "O tvN",
-      "title": "불가살 13회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
-        "hasAudioDescription": true,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "02:35",
-      "sheet": "연예오락채널",
-      "channel": "코미디TV",
-      "title": "니비성광미려 1회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": false,
-        "hasSubtitles": true,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
+        "hasKoreanSignLanguage": true,
         "ageRating": 15
       }
     },
@@ -560,13 +560,29 @@
       "time": "02:40",
       "sheet": "종합편성",
       "channel": "TV 조선",
-      "title": "스타다큐 마이웨이 364회",
+      "title": "싱싱! 고향별곡 325회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": false,
+        "hasSubtitles": true,
+        "hasAudioDescription": true,
+        "hasKoreanSignLanguage": false,
+        "ageRating": null
+      }
+    },
+    {
+      "day": "월",
+      "time": "02:45",
+      "sheet": "연예오락채널",
+      "channel": "O tvN",
+      "title": "머니게임 2회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
         "isRerun": true,
-        "hasSubtitles": true,
-        "hasAudioDescription": true,
+        "hasSubtitles": false,
+        "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
         "ageRating": 15
       }
@@ -575,8 +591,24 @@
       "day": "월",
       "time": "02:51",
       "sheet": "연예오락채널",
+      "channel": "JTBC2",
+      "title": "[연속방송]신의 구슬 1회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 19
+      }
+    },
+    {
+      "day": "월",
+      "time": "02:51",
+      "sheet": "연예오락채널",
       "channel": "MBC every1",
-      "title": "라이어 10회",
+      "title": "라이어 12회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -592,7 +624,7 @@
       "time": "03:00",
       "sheet": "연예오락채널",
       "channel": "CH W",
-      "title": "W랭귀지 - 일본어 387회",
+      "title": "W랭귀지 - 일본어 424회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -608,7 +640,7 @@
       "time": "03:00",
       "sheet": "종합편성",
       "channel": "JTBC",
-      "title": "JTBC 스페셜 다큐멘터리 4101회",
+      "title": "한블리 베스트 104회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -616,7 +648,39 @@
         "hasSubtitles": false,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
+      "time": "03:00",
+      "sheet": "종합편성",
+      "channel": "채널A",
+      "title": "채널A 스페셜 메디컬 인사이트 98회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": false,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
         "ageRating": null
+      }
+    },
+    {
+      "day": "월",
+      "time": "03:05",
+      "sheet": "연예오락채널",
+      "channel": "KBS joy",
+      "title": "스모킹 건 166회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
       }
     },
     {
@@ -624,7 +688,7 @@
       "time": "03:10",
       "sheet": "종합편성",
       "channel": "MBN",
-      "title": "[MBN 스페셜 다큐]라스트 캡틴 9회",
+      "title": "[MBN 스페셜 다큐]라스트 캡틴 13회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -637,42 +701,10 @@
     },
     {
       "day": "월",
-      "time": "03:10",
-      "sheet": "종합편성",
-      "channel": "채널A",
-      "title": "채널A 스페셜 미스터리 팩트체크 시즌5 12회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": false,
-        "hasSubtitles": true,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "03:19",
-      "sheet": "연예오락채널",
-      "channel": "JTBC2",
-      "title": "[최종회]파이널 테이블 12회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "03:35",
+      "time": "03:15",
       "sheet": "연예오락채널",
       "channel": "코미디TV",
-      "title": "니비성광미려 2회",
+      "title": "니비성광미려 20회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -685,10 +717,10 @@
     },
     {
       "day": "월",
-      "time": "03:40",
+      "time": "03:30",
       "sheet": "종합편성",
-      "channel": "TV 조선",
-      "title": "눈에 띄는 그녀들 7 14회",
+      "channel": "채널A",
+      "title": "채널A 스페셜 눈에 띄는 그녀들 8 40회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -701,10 +733,10 @@
     },
     {
       "day": "월",
-      "time": "03:44",
-      "sheet": "연예오락채널",
-      "channel": "E채널",
-      "title": "시골에 간 도시 Z 하이라이트 3회",
+      "time": "03:40",
+      "sheet": "종합편성",
+      "channel": "JTBC",
+      "title": "JTBC 스페셜 다큐멘터리 4115회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -712,54 +744,38 @@
         "hasSubtitles": false,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "03:45",
-      "sheet": "연예오락채널",
-      "channel": "O tvN",
-      "title": "불가살 14회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
-        "hasAudioDescription": true,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "03:55",
-      "sheet": "연예오락채널",
-      "channel": "KBS joy",
-      "title": "걸어서 세계속으로 트래블홀릭 54회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
-        "hasAudioDescription": true,
-        "hasKoreanSignLanguage": true,
         "ageRating": null
       }
     },
     {
       "day": "월",
-      "time": "03:59",
+      "time": "03:40",
+      "sheet": "종합편성",
+      "channel": "TV 조선",
+      "title": "눈에 띄는 그녀들 7 19회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": false,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 12
+      }
+    },
+    {
+      "day": "월",
+      "time": "03:57",
       "sheet": "연예오락채널",
-      "channel": "MBC every1",
-      "title": "오늘의 드라마 리뷰 : 오.드.리 5회",
+      "channel": "E채널",
+      "title": "탑골 랩소디 하이라이트 4회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
         "isRerun": true,
         "hasSubtitles": false,
-        "hasAudioDescription": true,
-        "hasKoreanSignLanguage": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
         "ageRating": 15
       }
     },
@@ -768,7 +784,7 @@
       "time": "04:00",
       "sheet": "연예오락채널",
       "channel": "CH W",
-      "title": "W랭귀지 - 일본어 388회",
+      "title": "W랭귀지 - 일본어 425회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -782,9 +798,25 @@
     {
       "day": "월",
       "time": "04:00",
-      "sheet": "종합편성",
-      "channel": "JTBC",
-      "title": "JTBC 스페셜 다큐멘터리 4103회",
+      "sheet": "연예오락채널",
+      "channel": "KBS joy",
+      "title": "걸어서 세계속으로 트래블홀릭 61회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": true,
+        "hasAudioDescription": true,
+        "hasKoreanSignLanguage": true,
+        "ageRating": null
+      }
+    },
+    {
+      "day": "월",
+      "time": "04:00",
+      "sheet": "연예오락채널",
+      "channel": "O tvN",
+      "title": "머니게임 3회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -792,7 +824,7 @@
         "hasSubtitles": false,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
-        "ageRating": null
+        "ageRating": 15
       }
     },
     {
@@ -800,7 +832,55 @@
       "time": "04:00",
       "sheet": "종합편성",
       "channel": "채널A",
-      "title": "채널A 스페셜 미스터리 팩트체크 시즌5 13회",
+      "title": "채널A 지진 대응 방송",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": true,
+        "hasAudioDescription": true,
+        "hasKoreanSignLanguage": true,
+        "ageRating": null
+      }
+    },
+    {
+      "day": "월",
+      "time": "04:04",
+      "sheet": "연예오락채널",
+      "channel": "MBC every1",
+      "title": "히든 아이 라이브이슈 19회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": false,
+        "hasAudioDescription": true,
+        "hasKoreanSignLanguage": true,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
+      "time": "04:05",
+      "sheet": "연예오락채널",
+      "channel": "E채널",
+      "title": "용감한 형사들 2 25회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": true,
+        "hasAudioDescription": true,
+        "hasKoreanSignLanguage": true,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
+      "time": "04:10",
+      "sheet": "종합편성",
+      "channel": "MBN",
+      "title": "빈칸채우기 스페셜 12회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -814,38 +894,6 @@
     {
       "day": "월",
       "time": "04:10",
-      "sheet": "종합편성",
-      "channel": "MBN",
-      "title": "휴먼다큐 사노라면 767회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
-        "hasAudioDescription": true,
-        "hasKoreanSignLanguage": false,
-        "ageRating": null
-      }
-    },
-    {
-      "day": "월",
-      "time": "04:14",
-      "sheet": "연예오락채널",
-      "channel": "E채널",
-      "title": "용감한 형사들 2 9회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
-        "hasAudioDescription": true,
-        "hasKoreanSignLanguage": true,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "04:15",
       "sheet": "연예오락채널",
       "channel": "tvN",
       "title": "언더커버 셰프 : 멀리서 찾아온 벗 스페셜 - 매력 만점 선배님들.ZIP 4회",
@@ -861,10 +909,10 @@
     },
     {
       "day": "월",
-      "time": "04:25",
-      "sheet": "연예오락채널",
-      "channel": "코미디TV",
-      "title": "니비성광미려 3회",
+      "time": "04:10",
+      "sheet": "종합편성",
+      "channel": "채널A",
+      "title": "채널A 스페셜 미스터리 팩트체크 시즌5 16회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -877,17 +925,49 @@
     },
     {
       "day": "월",
-      "time": "04:40",
+      "time": "04:10",
+      "sheet": "연예오락채널",
+      "channel": "코미디TV",
+      "title": "니비성광미려 21회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": false,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
+      "time": "04:18",
       "sheet": "연예오락채널",
       "channel": "JTBC2",
-      "title": "[성시경]냉장고를 부탁해 since 2014 99회",
+      "title": "[연속방송]신의 구슬 2회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
+      "time": "04:34",
+      "sheet": "연예오락채널",
+      "channel": "MBC every1",
+      "title": "히든 아이 라이브이슈 20회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
         "isRerun": true,
         "hasSubtitles": false,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
+        "hasAudioDescription": true,
+        "hasKoreanSignLanguage": true,
         "ageRating": 15
       }
     },
@@ -909,42 +989,10 @@
     },
     {
       "day": "월",
-      "time": "04:45",
-      "sheet": "연예오락채널",
-      "channel": "tvN",
-      "title": "너의 몸소리가 들려 42회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
       "time": "04:50",
       "sheet": "연예오락채널",
-      "channel": "O tvN",
-      "title": "불가살 15회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
-        "hasAudioDescription": true,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "04:55",
-      "sheet": "연예오락채널",
-      "channel": "KBS joy",
-      "title": "사장님 귀는 당나귀 귀 383회",
+      "channel": "tvN",
+      "title": "잡학자들 7회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -960,7 +1008,7 @@
       "time": "05:00",
       "sheet": "연예오락채널",
       "channel": "CH W",
-      "title": "W 일본어 캠프 316회",
+      "title": "W 일본어 캠프 387회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -976,7 +1024,7 @@
       "time": "05:00",
       "sheet": "지상파",
       "channel": "EBS1",
-      "title": "왕초보 영어 2858회",
+      "title": "왕초보 영어 2863회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -992,12 +1040,28 @@
       "time": "05:00",
       "sheet": "종합편성",
       "channel": "JTBC",
-      "title": "이토록 위대한 몸 63회",
+      "title": "내 아내의 속사정 2회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
         "isRerun": true,
         "hasSubtitles": false,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
+      "time": "05:00",
+      "sheet": "연예오락채널",
+      "channel": "KBS joy",
+      "title": "사장님 귀는 당나귀 귀 384회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": true,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
         "ageRating": 15
@@ -1054,22 +1118,6 @@
     {
       "day": "월",
       "time": "05:00",
-      "sheet": "종합편성",
-      "channel": "MBN",
-      "title": "천기누설 745회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": null
-      }
-    },
-    {
-      "day": "월",
-      "time": "05:00",
       "sheet": "지상파",
       "channel": "SBS",
       "title": "SBS 특선 다큐멘터리",
@@ -1088,15 +1136,15 @@
       "time": "05:00",
       "sheet": "종합편성",
       "channel": "TV 조선",
-      "title": "살맛나는 세상 875회",
+      "title": "장수상회 192회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
         "isRerun": true,
         "hasSubtitles": true,
-        "hasAudioDescription": true,
+        "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
-        "ageRating": null
+        "ageRating": 15
       }
     },
     {
@@ -1104,7 +1152,7 @@
       "time": "05:00",
       "sheet": "종합편성",
       "channel": "채널A",
-      "title": "스타건강랭킹 넘버원 69회",
+      "title": "스타건강랭킹 넘버원 70회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -1120,14 +1168,30 @@
       "time": "05:03",
       "sheet": "연예오락채널",
       "channel": "MBC every1",
-      "title": "히든 아이 라이브이슈 48회",
+      "title": "장미의 전쟁 스페셜 15회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
         "isRerun": true,
         "hasSubtitles": false,
-        "hasAudioDescription": true,
-        "hasKoreanSignLanguage": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
+      "time": "05:05",
+      "sheet": "연예오락채널",
+      "channel": "코미디TV",
+      "title": "니비성광미려 22회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": false,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
         "ageRating": 15
       }
     },
@@ -1149,26 +1213,10 @@
     },
     {
       "day": "월",
-      "time": "05:20",
-      "sheet": "연예오락채널",
-      "channel": "코미디TV",
-      "title": "조영구의 전국 가요 스타쇼 79회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": false,
-        "hasSubtitles": false,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 12
-      }
-    },
-    {
-      "day": "월",
-      "time": "05:30",
-      "sheet": "지상파",
-      "channel": "EBS1",
-      "title": "클래스 e 3강 당신의 프롬프트는 누구의 것인가요?>",
+      "time": "05:10",
+      "sheet": "종합편성",
+      "channel": "MBN",
+      "title": "휴먼다큐 사노라면 스페셜 28회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -1181,10 +1229,10 @@
     },
     {
       "day": "월",
-      "time": "05:38",
+      "time": "05:10",
       "sheet": "연예오락채널",
-      "channel": "MBC every1",
-      "title": "장미의 전쟁 스페셜 10회",
+      "channel": "O tvN",
+      "title": "보검 매직컬-도란도란 사랑방",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -1197,10 +1245,74 @@
     },
     {
       "day": "월",
-      "time": "05:46",
+      "time": "05:22",
+      "sheet": "연예오락채널",
+      "channel": "MBC every1",
+      "title": "히든 아이 라이브이슈 52회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": false,
+        "hasAudioDescription": true,
+        "hasKoreanSignLanguage": true,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
+      "time": "05:30",
+      "sheet": "지상파",
+      "channel": "EBS1",
+      "title": "클래스 e 1강 세 살 관계, 여든까지 간다>",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": false,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": null
+      }
+    },
+    {
+      "day": "월",
+      "time": "05:35",
+      "sheet": "연예오락채널",
+      "channel": "O tvN",
+      "title": "너는 나의 봄 15회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
+      "time": "05:39",
+      "sheet": "연예오락채널",
+      "channel": "JTBC2",
+      "title": "사건반장 2945회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": false,
+        "hasSubtitles": false,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
+      "time": "05:42",
       "sheet": "연예오락채널",
       "channel": "E채널",
-      "title": "전지적 참견 시점 413회",
+      "title": "맛있는 녀석들 228회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -1229,47 +1341,15 @@
     },
     {
       "day": "월",
-      "time": "05:54",
-      "sheet": "연예오락채널",
-      "channel": "JTBC2",
-      "title": "사건반장 2941회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": false,
-        "hasSubtitles": false,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
       "time": "05:55",
       "sheet": "연예오락채널",
       "channel": "tvN",
-      "title": "너의 몸소리가 들려 84회",
+      "title": "너의 몸소리가 들려 85회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
         "isRerun": true,
         "hasSubtitles": false,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "05:56",
-      "sheet": "연예오락채널",
-      "channel": "MBC every1",
-      "title": "히든 아이 111회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
         "ageRating": 15
@@ -1280,7 +1360,7 @@
       "time": "06:00",
       "sheet": "연예오락채널",
       "channel": "CH W",
-      "title": "W 일본어 캠프 317회",
+      "title": "W 일본어 캠프 388회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -1312,7 +1392,7 @@
       "time": "06:00",
       "sheet": "종합편성",
       "channel": "JTBC",
-      "title": "이토록 위대한 몸 64회",
+      "title": "이토록 위대한 몸 65회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -1360,7 +1440,7 @@
       "time": "06:00",
       "sheet": "종합편성",
       "channel": "MBN",
-      "title": "퀸 메이커 5회",
+      "title": "특집 다큐 H 중년의 비만 소화력으로 해결하라",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -1368,7 +1448,7 @@
         "hasSubtitles": true,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
-        "ageRating": 12
+        "ageRating": null
       }
     },
     {
@@ -1408,7 +1488,7 @@
       "time": "06:00",
       "sheet": "종합편성",
       "channel": "TV 조선",
-      "title": "건강한 집 2 126회",
+      "title": "건강한 집 2 특별판 28회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -1424,7 +1504,7 @@
       "time": "06:00",
       "sheet": "종합편성",
       "channel": "채널A",
-      "title": "우리동네 셀럽 1%의 비밀 23회",
+      "title": "알아야산다 45회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -1433,6 +1513,22 @@
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
         "ageRating": null
+      }
+    },
+    {
+      "day": "월",
+      "time": "06:00",
+      "sheet": "연예오락채널",
+      "channel": "코미디TV",
+      "title": "열린성인가요콘서트2 74회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": false,
+        "hasSubtitles": false,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 12
       }
     },
     {
@@ -1449,6 +1545,22 @@
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
         "ageRating": null
+      }
+    },
+    {
+      "day": "월",
+      "time": "06:08",
+      "sheet": "연예오락채널",
+      "channel": "MBC every1",
+      "title": "히든 아이 112회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
       }
     },
     {
@@ -1485,22 +1597,6 @@
     },
     {
       "day": "월",
-      "time": "06:10",
-      "sheet": "연예오락채널",
-      "channel": "O tvN",
-      "title": "불가살 16회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
-        "hasAudioDescription": true,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
       "time": "06:20",
       "sheet": "지상파",
       "channel": "EBS2",
@@ -1517,26 +1613,10 @@
     },
     {
       "day": "월",
-      "time": "06:20",
-      "sheet": "연예오락채널",
-      "channel": "코미디TV",
-      "title": "이부영 &유예진의 음악캠프 22회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": false,
-        "hasSubtitles": false,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 12
-      }
-    },
-    {
-      "day": "월",
       "time": "06:25",
       "sheet": "연예오락채널",
       "channel": "KBS joy",
-      "title": "옥탑방의 문제아들 267회",
+      "title": "옥탑방의 문제아들 272회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -1597,6 +1677,22 @@
     },
     {
       "day": "월",
+      "time": "06:41",
+      "sheet": "연예오락채널",
+      "channel": "JTBC2",
+      "title": "[첫 방송]신의 구슬 1회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
       "time": "06:50",
       "sheet": "지상파",
       "channel": "EBS2",
@@ -1631,8 +1727,8 @@
       "day": "월",
       "time": "06:55",
       "sheet": "연예오락채널",
-      "channel": "JTBC2",
-      "title": "[연속방송]파이널 테이블 11회",
+      "channel": "O tvN",
+      "title": "너는 나의 봄 16회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -1647,16 +1743,16 @@
       "day": "월",
       "time": "06:55",
       "sheet": "연예오락채널",
-      "channel": "tvN",
-      "title": "웰컴 투 불로촌 126회",
+      "channel": "코미디TV",
+      "title": "이부영 &유예진의 음악캠프 24회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
+        "isRerun": false,
+        "hasSubtitles": false,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
-        "ageRating": 15
+        "ageRating": 12
       }
     },
     {
@@ -1664,7 +1760,7 @@
       "time": "07:00",
       "sheet": "연예오락채널",
       "channel": "CH W",
-      "title": "W 일본어 캠프 318회",
+      "title": "W 일본어 캠프 389회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -1696,7 +1792,7 @@
       "time": "07:00",
       "sheet": "지상파",
       "channel": "EBS2",
-      "title": "왕초보 영어 2853회",
+      "title": "왕초보 영어 2858회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -1712,7 +1808,7 @@
       "time": "07:00",
       "sheet": "종합편성",
       "channel": "JTBC",
-      "title": "아기종벌레 포포 1회",
+      "title": "아기종벌레 포포 7회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -1720,7 +1816,7 @@
         "hasSubtitles": false,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
-        "ageRating": null
+        "ageRating": 7
       }
     },
     {
@@ -1760,7 +1856,7 @@
       "time": "07:00",
       "sheet": "종합편성",
       "channel": "TV 조선",
-      "title": "건강박사 옹달쌤 38회",
+      "title": "건강박사 옹달쌤 43회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -1769,6 +1865,22 @@
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
         "ageRating": 12
+      }
+    },
+    {
+      "day": "월",
+      "time": "07:00",
+      "sheet": "연예오락채널",
+      "channel": "tvN",
+      "title": "웰컴 투 불로촌 127회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
       }
     },
     {
@@ -1805,14 +1917,14 @@
     },
     {
       "day": "월",
-      "time": "07:25",
-      "sheet": "연예오락채널",
-      "channel": "코미디TV",
-      "title": "랜선육아왕 : 꽃꼬마프로젝트 2회",
+      "time": "07:30",
+      "sheet": "지상파",
+      "channel": "EBS1",
+      "title": "미니특공대 킹 가디언 : 평화의 수호자",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
-        "isRerun": false,
+        "isRerun": true,
         "hasSubtitles": false,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
@@ -1823,24 +1935,8 @@
       "day": "월",
       "time": "07:30",
       "sheet": "지상파",
-      "channel": "EBS1",
-      "title": "냠냠 히어로 슈퍼잭",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": false,
-        "hasSubtitles": true,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": null
-      }
-    },
-    {
-      "day": "월",
-      "time": "07:30",
-      "sheet": "지상파",
       "channel": "EBS2",
-      "title": "왕초보 영어 2858회",
+      "title": "왕초보 영어 2863회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -1904,7 +2000,7 @@
       "time": "07:30",
       "sheet": "종합편성",
       "channel": "채널A",
-      "title": "헬로카봇 용사2 4회",
+      "title": "마카앤로니 4 1회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -1917,26 +2013,10 @@
     },
     {
       "day": "월",
-      "time": "07:35",
+      "time": "07:31",
       "sheet": "연예오락채널",
-      "channel": "O tvN",
-      "title": "너는 나의 봄 3회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "07:39",
-      "sheet": "연예오락채널",
-      "channel": "MBC every1",
-      "title": "계약 결혼 9회",
+      "channel": "E채널",
+      "title": "굿파트너 2 5회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -1952,7 +2032,7 @@
       "time": "07:40",
       "sheet": "연예오락채널",
       "channel": "KBS joy",
-      "title": "신상출시 편스토랑 347회",
+      "title": "신상출시 편스토랑 348회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -1992,22 +2072,6 @@
         "hasSubtitles": true,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": true,
-        "ageRating": null
-      }
-    },
-    {
-      "day": "월",
-      "time": "07:43",
-      "sheet": "연예오락채널",
-      "channel": "E채널",
-      "title": "유 퀴즈 온 더 블럭 357회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": false,
-        "hasSubtitles": true,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
         "ageRating": null
       }
     },
@@ -2061,10 +2125,26 @@
     },
     {
       "day": "월",
+      "time": "07:53",
+      "sheet": "연예오락채널",
+      "channel": "MBC every1",
+      "title": "계약 결혼 10회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
       "time": "08:00",
       "sheet": "연예오락채널",
       "channel": "CH W",
-      "title": "W 일본어 캠프 319회",
+      "title": "W 일본어 캠프 390회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -2112,7 +2192,7 @@
       "time": "08:00",
       "sheet": "종합편성",
       "channel": "JTBC",
-      "title": "몸이 답이다 스페셜 13회",
+      "title": "몸이 답이다 스페셜 14회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -2144,12 +2224,12 @@
       "time": "08:00",
       "sheet": "연예오락채널",
       "channel": "tvN",
-      "title": "이호선 상담소:호랑이쌤의 1:1 밀착 솔루션",
+      "title": "무쇠소녀단3 2회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
         "isRerun": true,
-        "hasSubtitles": false,
+        "hasSubtitles": true,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
         "ageRating": 15
@@ -2169,6 +2249,54 @@
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
         "ageRating": null
+      }
+    },
+    {
+      "day": "월",
+      "time": "08:00",
+      "sheet": "연예오락채널",
+      "channel": "코미디TV",
+      "title": "침묵의 방문자 1회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": false,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
+      "time": "08:03",
+      "sheet": "연예오락채널",
+      "channel": "JTBC2",
+      "title": "[안보현X이성민]신의 구슬 2회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
+      "time": "08:05",
+      "sheet": "연예오락채널",
+      "channel": "O tvN",
+      "title": "기프트 1회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": false,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
       }
     },
     {
@@ -2198,23 +2326,7 @@
         "isLive": false,
         "isRerun": true,
         "hasSubtitles": false,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "08:16",
-      "sheet": "연예오락채널",
-      "channel": "JTBC2",
-      "title": "[최종회]파이널 테이블 12회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
-        "hasAudioDescription": false,
+        "hasAudioDescription": true,
         "hasKoreanSignLanguage": false,
         "ageRating": 15
       }
@@ -2224,7 +2336,7 @@
       "time": "08:20",
       "sheet": "지상파",
       "channel": "EBS1",
-      "title": "한글용사 아이야 14회",
+      "title": "한글용사 아이야 15회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -2288,7 +2400,7 @@
       "time": "08:35",
       "sheet": "지상파",
       "channel": "EBS1",
-      "title": "한글용사 아이야 13회",
+      "title": "한글용사 아이야 14회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -2304,7 +2416,7 @@
       "time": "08:40",
       "sheet": "지상파",
       "channel": "KBS2",
-      "title": "일일드라마 엄마가 미쳤어요 45회",
+      "title": "일일드라마 엄마가 미쳤어요 49회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -2368,7 +2480,7 @@
       "time": "08:50",
       "sheet": "지상파",
       "channel": "MBC",
-      "title": "가족관계증명서 90회",
+      "title": "가족관계증명서 94회",
       "metadata": {
         "videoQuality": "UHD",
         "isLive": false,
@@ -2432,7 +2544,7 @@
       "time": "09:00",
       "sheet": "연예오락채널",
       "channel": "CH W",
-      "title": "W 일본어 캠프 320회",
+      "title": "W랭귀지 - 일본어 426회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -2462,9 +2574,25 @@
     {
       "day": "월",
       "time": "09:00",
+      "sheet": "연예오락채널",
+      "channel": "E채널",
+      "title": "굿파트너 2 6회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
+      "time": "09:00",
       "sheet": "종합편성",
       "channel": "JTBC",
-      "title": "친절한 진료실 스페셜 67회",
+      "title": "친절한 진료실 스페셜 244회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -2480,28 +2608,12 @@
       "time": "09:00",
       "sheet": "연예오락채널",
       "channel": "KBS joy",
-      "title": "살림하는 남자들 2 484회",
+      "title": "살림하는 남자들 2 485회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
         "isRerun": true,
         "hasSubtitles": true,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "09:00",
-      "sheet": "연예오락채널",
-      "channel": "코미디TV",
-      "title": "나 혼자 산다 633회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": false,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
         "ageRating": 15
@@ -2511,40 +2623,8 @@
       "day": "월",
       "time": "09:05",
       "sheet": "연예오락채널",
-      "channel": "O tvN",
-      "title": "너는 나의 봄 4회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "09:10",
-      "sheet": "연예오락채널",
-      "channel": "tvN",
-      "title": "유 퀴즈 온 더 블럭 370회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": null
-      }
-    },
-    {
-      "day": "월",
-      "time": "09:13",
-      "sheet": "연예오락채널",
-      "channel": "MBC every1",
-      "title": "나 혼자 산다 675회",
+      "channel": "코미디TV",
+      "title": "뿅뿅 지구오락실 3 10회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -2576,7 +2656,7 @@
       "time": "09:20",
       "sheet": "지상파",
       "channel": "KBS2",
-      "title": "일일드라마 욕망의 덫 67회",
+      "title": "일일드라마 욕망의 덫 72회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -2601,6 +2681,38 @@
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
         "ageRating": null
+      }
+    },
+    {
+      "day": "월",
+      "time": "09:25",
+      "sheet": "연예오락채널",
+      "channel": "JTBC2",
+      "title": "[100회특집-안세영]냉장고를 부탁해 since 2014 100회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": false,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
+      "time": "09:28",
+      "sheet": "연예오락채널",
+      "channel": "MBC every1",
+      "title": "놀면 뭐하니? <95 MBC 서울가요제> 355회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
       }
     },
     {
@@ -2656,7 +2768,7 @@
       "time": "09:30",
       "sheet": "종합편성",
       "channel": "MBN",
-      "title": "해피라이프 Make Better Next 50회",
+      "title": "해피라이프 Make Better Next 54회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": true,
@@ -2665,6 +2777,22 @@
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
         "ageRating": null
+      }
+    },
+    {
+      "day": "월",
+      "time": "09:30",
+      "sheet": "연예오락채널",
+      "channel": "O tvN",
+      "title": "기프트 2회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": false,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
       }
     },
     {
@@ -2681,22 +2809,6 @@
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
         "ageRating": null
-      }
-    },
-    {
-      "day": "월",
-      "time": "09:39",
-      "sheet": "연예오락채널",
-      "channel": "JTBC2",
-      "title": "[성시경]냉장고를 부탁해 since 2014 99회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": false,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
       }
     },
     {
@@ -2765,26 +2877,10 @@
     },
     {
       "day": "월",
-      "time": "09:58",
-      "sheet": "연예오락채널",
-      "channel": "E채널",
-      "title": "굿파트너 2 3회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
       "time": "10:00",
       "sheet": "연예오락채널",
       "channel": "CH W",
-      "title": "W 일본어 캠프 321회",
+      "title": "W랭귀지 - 일본어 427회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -2816,7 +2912,7 @@
       "time": "10:00",
       "sheet": "종합편성",
       "channel": "JTBC",
-      "title": "내 몸을 부탁해 53회",
+      "title": "내 아내의 속사정 2회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -2861,6 +2957,22 @@
     },
     {
       "day": "월",
+      "time": "10:05",
+      "sheet": "연예오락채널",
+      "channel": "tvN",
+      "title": "보검 매직컬2 2회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
       "time": "10:15",
       "sheet": "지상파",
       "channel": "EBS2",
@@ -2880,7 +2992,7 @@
       "time": "10:20",
       "sheet": "연예오락채널",
       "channel": "KBS joy",
-      "title": "영화가 좋다 1033회",
+      "title": "영화가 좋다 1034회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -2912,7 +3024,7 @@
       "time": "10:20",
       "sheet": "종합편성",
       "channel": "TV 조선",
-      "title": "명의보감 닥터스 24회",
+      "title": "명의보감 닥터스 특별판 4회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -2944,7 +3056,7 @@
       "time": "10:30",
       "sheet": "종합편성",
       "channel": "MBN",
-      "title": "보부상 45회",
+      "title": "보부상 49회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": true,
@@ -2953,22 +3065,6 @@
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
         "ageRating": null
-      }
-    },
-    {
-      "day": "월",
-      "time": "10:30",
-      "sheet": "연예오락채널",
-      "channel": "O tvN",
-      "title": "100일의 거짓말 15회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": false,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
       }
     },
     {
@@ -2992,7 +3088,23 @@
       "time": "10:30",
       "sheet": "종합편성",
       "channel": "채널A",
-      "title": "티처스3: 재수전쟁 7회",
+      "title": "개와 늑대의 시간 2 45회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": true,
+        "hasAudioDescription": true,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
+      "time": "10:34",
+      "sheet": "연예오락채널",
+      "channel": "E채널",
+      "title": "전지적 참견 시점 414회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -3000,7 +3112,7 @@
         "hasSubtitles": true,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
-        "ageRating": 12
+        "ageRating": 15
       }
     },
     {
@@ -3069,10 +3181,26 @@
     },
     {
       "day": "월",
-      "time": "10:45",
+      "time": "10:50",
+      "sheet": "종합편성",
+      "channel": "JTBC",
+      "title": "이혼숙려캠프 핫 클립 4회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": false,
+        "hasSubtitles": false,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
+      "time": "10:50",
       "sheet": "연예오락채널",
-      "channel": "코미디TV",
-      "title": "맛있는 녀석들 591회",
+      "channel": "O tvN",
+      "title": "뜨거운 안녕 7회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -3085,26 +3213,10 @@
     },
     {
       "day": "월",
-      "time": "10:50",
-      "sheet": "종합편성",
-      "channel": "JTBC",
-      "title": "이혼숙려캠프 핫 클립 3회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": false,
-        "hasSubtitles": false,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "10:55",
+      "time": "10:56",
       "sheet": "연예오락채널",
       "channel": "MBC every1",
-      "title": "전지적 집착 시점 4회",
+      "title": "복면가왕:황금마스크 1회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -3112,7 +3224,7 @@
         "hasSubtitles": true,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
-        "ageRating": 15
+        "ageRating": 12
       }
     },
     {
@@ -3120,7 +3232,7 @@
       "time": "11:00",
       "sheet": "연예오락채널",
       "channel": "CH W",
-      "title": "W 일본어 캠프 322회",
+      "title": "내 안의 그녀 1회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -3128,7 +3240,7 @@
         "hasSubtitles": false,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
-        "ageRating": 12
+        "ageRating": 15
       }
     },
     {
@@ -3232,7 +3344,7 @@
       "time": "11:10",
       "sheet": "종합편성",
       "channel": "TV 조선",
-      "title": "니니키즈 36회",
+      "title": "니니키즈 42회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -3245,10 +3357,10 @@
     },
     {
       "day": "월",
-      "time": "11:15",
-      "sheet": "지상파",
-      "channel": "MBC",
-      "title": "건강의 재구성 썰록",
+      "time": "11:14",
+      "sheet": "연예오락채널",
+      "channel": "JTBC2",
+      "title": "[첫 방송]신의 구슬 1회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -3261,10 +3373,42 @@
     },
     {
       "day": "월",
+      "time": "11:15",
+      "sheet": "지상파",
+      "channel": "MBC",
+      "title": "찾아가는 꾸러기교실",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": true,
+        "hasAudioDescription": true,
+        "hasKoreanSignLanguage": false,
+        "ageRating": null
+      }
+    },
+    {
+      "day": "월",
+      "time": "11:15",
+      "sheet": "연예오락채널",
+      "channel": "코미디TV",
+      "title": "오늘부터 운동뚱 67회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": false,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
       "time": "11:20",
       "sheet": "종합편성",
       "channel": "JTBC",
-      "title": "다큐플러스Q 25회",
+      "title": "지킬박사와 가이드 200회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -3280,39 +3424,7 @@
       "time": "11:25",
       "sheet": "연예오락채널",
       "channel": "KBS joy",
-      "title": "계약결혼 9회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "11:28",
-      "sheet": "연예오락채널",
-      "channel": "JTBC2",
-      "title": "[연속방송]파이널 테이블 11회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "11:29",
-      "sheet": "연예오락채널",
-      "channel": "E채널",
-      "title": "굿파트너 2 4회",
+      "title": "계약결혼 10회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -3344,7 +3456,7 @@
       "time": "11:30",
       "sheet": "종합편성",
       "channel": "MBN",
-      "title": "꼬마캐리 탐구생활 심화학습 38회",
+      "title": "꼬마캐리 탐구생활 심화학습 40회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -3357,10 +3469,10 @@
     },
     {
       "day": "월",
-      "time": "11:35",
-      "sheet": "연예오락채널",
-      "channel": "tvN",
-      "title": "그냥사람친구 1회",
+      "time": "11:40",
+      "sheet": "종합편성",
+      "channel": "TV 조선",
+      "title": "어른왕자",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -3369,22 +3481,6 @@
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
         "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "11:40",
-      "sheet": "종합편성",
-      "channel": "TV 조선",
-      "title": "[TV CHOSUN 특집다큐] 자원전쟁 - 새로운 광맥을 찾아서",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": false,
-        "hasSubtitles": true,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": null
       }
     },
     {
@@ -3405,10 +3501,42 @@
     },
     {
       "day": "월",
+      "time": "11:45",
+      "sheet": "지상파",
+      "channel": "MBC",
+      "title": "톰토미",
+      "metadata": {
+        "videoQuality": "UHD",
+        "isLive": false,
+        "isRerun": false,
+        "hasSubtitles": true,
+        "hasAudioDescription": true,
+        "hasKoreanSignLanguage": false,
+        "ageRating": null
+      }
+    },
+    {
+      "day": "월",
+      "time": "11:45",
+      "sheet": "연예오락채널",
+      "channel": "tvN",
+      "title": "유 퀴즈 온 더 블럭 371회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": null
+      }
+    },
+    {
+      "day": "월",
       "time": "12:00",
       "sheet": "연예오락채널",
       "channel": "CH W",
-      "title": "연속TV소설 오싱 <175-17회>",
+      "title": "연속TV소설 오싱 <217-219회>",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -3488,7 +3616,7 @@
       "time": "12:00",
       "sheet": "종합편성",
       "channel": "MBN",
-      "title": "우리들의 쇼10 4회",
+      "title": "우리들의 쇼10 9회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -3533,15 +3661,15 @@
     },
     {
       "day": "월",
-      "time": "12:05",
+      "time": "12:00",
       "sheet": "연예오락채널",
-      "channel": "O tvN",
-      "title": "100일의 거짓말 16회",
+      "channel": "코미디TV",
+      "title": "언더커버 셰프 9회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
         "isRerun": true,
-        "hasSubtitles": false,
+        "hasSubtitles": true,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
         "ageRating": 15
@@ -3561,6 +3689,22 @@
         "hasAudioDescription": true,
         "hasKoreanSignLanguage": false,
         "ageRating": null
+      }
+    },
+    {
+      "day": "월",
+      "time": "12:10",
+      "sheet": "연예오락채널",
+      "channel": "O tvN",
+      "title": "뜨거운 안녕 7회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": false,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
       }
     },
     {
@@ -3600,7 +3744,7 @@
       "time": "12:20",
       "sheet": "종합편성",
       "channel": "JTBC",
-      "title": "냉장고를 부탁해 since 2014 99회",
+      "title": "냉장고를 부탁해 since 2014 100회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -3613,34 +3757,34 @@
     },
     {
       "day": "월",
-      "time": "12:20",
-      "sheet": "연예오락채널",
-      "channel": "코미디TV",
-      "title": "언더커버 셰프 8회",
+      "time": "12:25",
+      "sheet": "지상파",
+      "channel": "MBC",
+      "title": "라이어 12회",
       "metadata": {
-        "videoQuality": "HD",
+        "videoQuality": "UHD",
         "isLive": false,
         "isRerun": true,
         "hasSubtitles": true,
-        "hasAudioDescription": false,
+        "hasAudioDescription": true,
         "hasKoreanSignLanguage": false,
         "ageRating": 15
       }
     },
     {
       "day": "월",
-      "time": "12:25",
-      "sheet": "지상파",
-      "channel": "MBC",
-      "title": "오늘N",
+      "time": "12:28",
+      "sheet": "연예오락채널",
+      "channel": "E채널",
+      "title": "놀면 뭐하니? 345회",
       "metadata": {
-        "videoQuality": "UHD",
+        "videoQuality": "HD",
         "isLive": false,
-        "isRerun": true,
+        "isRerun": false,
         "hasSubtitles": true,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
-        "ageRating": 12
+        "ageRating": 15
       }
     },
     {
@@ -3661,6 +3805,22 @@
     },
     {
       "day": "월",
+      "time": "12:36",
+      "sheet": "연예오락채널",
+      "channel": "JTBC2",
+      "title": "[안보현X이성민]신의 구슬 2회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
       "time": "12:40",
       "sheet": "지상파",
       "channel": "KBS2",
@@ -3677,26 +3837,10 @@
     },
     {
       "day": "월",
-      "time": "12:40",
-      "sheet": "종합편성",
-      "channel": "TV 조선",
-      "title": "금타는 금요일 특별판 5회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "12:43",
+      "time": "12:41",
       "sheet": "연예오락채널",
       "channel": "MBC every1",
-      "title": "전지적 참견 시점 426회",
+      "title": "전지적 참견 시점 427회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -3728,7 +3872,7 @@
       "time": "12:45",
       "sheet": "지상파",
       "channel": "SBS",
-      "title": "잔망루피 먹방",
+      "title": "반짝반짝 마미두",
       "metadata": {
         "videoQuality": "UHD",
         "isLive": false,
@@ -3736,23 +3880,7 @@
         "hasSubtitles": true,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
-        "ageRating": 7
-      }
-    },
-    {
-      "day": "월",
-      "time": "12:48",
-      "sheet": "연예오락채널",
-      "channel": "JTBC2",
-      "title": "[최종회]파이널 테이블 12회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
+        "ageRating": null
       }
     },
     {
@@ -3773,26 +3901,10 @@
     },
     {
       "day": "월",
-      "time": "12:56",
-      "sheet": "연예오락채널",
-      "channel": "E채널",
-      "title": "놀면 뭐하니? 344회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": false,
-        "hasSubtitles": true,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
       "time": "13:00",
       "sheet": "연예오락채널",
       "channel": "CH W",
-      "title": "연속TV소설 오싱 <178-180회>",
+      "title": "연속TV소설 오싱 <220-222회>",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -3840,15 +3952,15 @@
       "time": "13:00",
       "sheet": "지상파",
       "channel": "SBS",
-      "title": "오늘부터, 인생 2막",
+      "title": "영재발굴단 더 사이언티스트",
       "metadata": {
-        "videoQuality": "UHD",
+        "videoQuality": "HD",
         "isLive": false,
         "isRerun": true,
         "hasSubtitles": true,
-        "hasAudioDescription": false,
+        "hasAudioDescription": true,
         "hasKoreanSignLanguage": false,
-        "ageRating": 12
+        "ageRating": null
       }
     },
     {
@@ -3885,10 +3997,10 @@
     },
     {
       "day": "월",
-      "time": "13:10",
+      "time": "13:05",
       "sheet": "연예오락채널",
       "channel": "KBS joy",
-      "title": "신상출시 편스토랑 347회",
+      "title": "신상출시 편스토랑 348회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -3904,13 +4016,13 @@
       "time": "13:20",
       "sheet": "종합편성",
       "channel": "채널A",
-      "title": "알아야산다 86회",
+      "title": "특별기획 관절염, 연골을 베는 칼날",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
         "isRerun": true,
         "hasSubtitles": true,
-        "hasAudioDescription": true,
+        "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
         "ageRating": null
       }
@@ -3929,22 +4041,6 @@
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
         "ageRating": 7
-      }
-    },
-    {
-      "day": "월",
-      "time": "13:25",
-      "sheet": "지상파",
-      "channel": "MBC",
-      "title": "톰토미",
-      "metadata": {
-        "videoQuality": "UHD",
-        "isLive": false,
-        "isRerun": false,
-        "hasSubtitles": true,
-        "hasAudioDescription": true,
-        "hasKoreanSignLanguage": false,
-        "ageRating": null
       }
     },
     {
@@ -3968,7 +4064,7 @@
       "time": "13:35",
       "sheet": "지상파",
       "channel": "EBS1",
-      "title": "위대한 수업, 그레이트 마인즈 2강 2023 노벨 화학상 이야기>",
+      "title": "위대한 수업, 그레이트 마인즈 2강 AI는 어떻게 생각하는 법을 배웠나>",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -3983,8 +4079,24 @@
       "day": "월",
       "time": "13:35",
       "sheet": "연예오락채널",
-      "channel": "tvN",
-      "title": "보검 매직컬2 1회",
+      "channel": "O tvN",
+      "title": "졸업 1회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": false,
+        "hasAudioDescription": true,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
+      "time": "13:40",
+      "sheet": "종합편성",
+      "channel": "JTBC",
+      "title": "신의 구슬 1회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -4000,15 +4112,15 @@
       "time": "13:40",
       "sheet": "지상파",
       "channel": "MBC",
-      "title": "주니토니 이야기",
+      "title": "너의 그라운드 프리미어",
       "metadata": {
-        "videoQuality": "UHD",
+        "videoQuality": "HD",
         "isLive": false,
-        "isRerun": true,
+        "isRerun": false,
         "hasSubtitles": true,
-        "hasAudioDescription": true,
+        "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
-        "ageRating": null
+        "ageRating": 15
       }
     },
     {
@@ -4080,13 +4192,13 @@
       "time": "13:50",
       "sheet": "종합편성",
       "channel": "MBN",
-      "title": "특종세상 767회",
+      "title": "특종세상 766회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
         "isRerun": true,
         "hasSubtitles": true,
-        "hasAudioDescription": false,
+        "hasAudioDescription": true,
         "hasKoreanSignLanguage": false,
         "ageRating": 15
       }
@@ -4125,10 +4237,26 @@
     },
     {
       "day": "월",
+      "time": "13:58",
+      "sheet": "연예오락채널",
+      "channel": "JTBC2",
+      "title": "[100회특집-안세영]냉장고를 부탁해 since 2014 100회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": false,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
       "time": "14:00",
       "sheet": "연예오락채널",
       "channel": "CH W",
-      "title": "W랭귀지 - 일본어 389회",
+      "title": "반숙남녀 1회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -4136,7 +4264,7 @@
         "hasSubtitles": false,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
-        "ageRating": 12
+        "ageRating": 15
       }
     },
     {
@@ -4144,7 +4272,7 @@
       "time": "14:00",
       "sheet": "지상파",
       "channel": "EBS2",
-      "title": "클래스 e 1강 AI 시대, 당신은 더 똑똑해졌나요?>",
+      "title": "클래스 e 3강 당신의 프롬프트는 누구의 것인가요?>",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -4189,15 +4317,15 @@
     },
     {
       "day": "월",
-      "time": "14:05",
+      "time": "14:03",
       "sheet": "연예오락채널",
-      "channel": "O tvN",
-      "title": "언니네 산지직송3-네 식구 산지 라이프",
+      "channel": "E채널",
+      "title": "굿파트너 2 5회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
         "isRerun": true,
-        "hasSubtitles": false,
+        "hasSubtitles": true,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
         "ageRating": 15
@@ -4222,22 +4350,6 @@
     {
       "day": "월",
       "time": "14:10",
-      "sheet": "종합편성",
-      "channel": "JTBC",
-      "title": "아는 형님 553회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": false,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "14:10",
       "sheet": "지상파",
       "channel": "KBS1",
       "title": "다큐 인사이트",
@@ -4253,10 +4365,26 @@
     },
     {
       "day": "월",
-      "time": "14:11",
+      "time": "14:10",
       "sheet": "연예오락채널",
-      "channel": "JTBC2",
-      "title": "[성시경]냉장고를 부탁해 since 2014 99회",
+      "channel": "tvN",
+      "title": "그냥사람친구 2회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
+      "time": "14:15",
+      "sheet": "연예오락채널",
+      "channel": "코미디TV",
+      "title": "대식좌의 밥상 54회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -4288,7 +4416,7 @@
       "time": "14:20",
       "sheet": "종합편성",
       "channel": "MBN",
-      "title": "속풀이쇼 동치미 724회",
+      "title": "속풀이쇼 동치미 725회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -4304,7 +4432,7 @@
       "time": "14:20",
       "sheet": "종합편성",
       "channel": "채널A",
-      "title": "개와 늑대의 시간 2 44회",
+      "title": "이제 만나러 갑니다 스페셜 776회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -4312,23 +4440,7 @@
         "hasSubtitles": true,
         "hasAudioDescription": true,
         "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "14:30",
-      "sheet": "연예오락채널",
-      "channel": "E채널",
-      "title": "굿파트너 2 3회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
+        "ageRating": 12
       }
     },
     {
@@ -4336,7 +4448,7 @@
       "time": "14:30",
       "sheet": "연예오락채널",
       "channel": "KBS joy",
-      "title": "무엇이든 물어보살 391회",
+      "title": "무엇이든 물어보살 392회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -4352,7 +4464,7 @@
       "time": "14:30",
       "sheet": "종합편성",
       "channel": "TV 조선",
-      "title": "스피드퀸 1회",
+      "title": "스피드퀸 2회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -4365,26 +4477,10 @@
     },
     {
       "day": "월",
-      "time": "14:35",
+      "time": "14:32",
       "sheet": "연예오락채널",
       "channel": "MBC every1",
-      "title": "놀면 뭐하니? 354회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "14:35",
-      "sheet": "연예오락채널",
-      "channel": "O tvN",
-      "title": "아는 와이프 1회",
+      "title": "나 혼자 산다 676회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -4413,15 +4509,15 @@
     },
     {
       "day": "월",
-      "time": "14:40",
-      "sheet": "연예오락채널",
-      "channel": "코미디TV",
-      "title": "콩콩팡팡(콩 심은 데 콩 나서 웃음팡 행복팡 해외탐방) 1회",
+      "time": "14:50",
+      "sheet": "종합편성",
+      "channel": "JTBC",
+      "title": "신의 구슬 2회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
-        "isRerun": false,
-        "hasSubtitles": true,
+        "isRerun": true,
+        "hasSubtitles": false,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
         "ageRating": 15
@@ -4448,7 +4544,7 @@
       "time": "15:00",
       "sheet": "연예오락채널",
       "channel": "CH W",
-      "title": "W랭귀지 - 일본어 390회",
+      "title": "반숙남녀 2회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -4456,7 +4552,7 @@
         "hasSubtitles": false,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
-        "ageRating": 12
+        "ageRating": 15
       }
     },
     {
@@ -4509,6 +4605,22 @@
     },
     {
       "day": "월",
+      "time": "15:00",
+      "sheet": "연예오락채널",
+      "channel": "O tvN",
+      "title": "졸업 2회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": false,
+        "hasAudioDescription": true,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
       "time": "15:10",
       "sheet": "지상파",
       "channel": "KBS1",
@@ -4541,15 +4653,15 @@
     },
     {
       "day": "월",
-      "time": "15:15",
+      "time": "15:29",
       "sheet": "연예오락채널",
-      "channel": "tvN",
-      "title": "100일의 거짓말 15회",
+      "channel": "E채널",
+      "title": "굿파트너 2 6회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
         "isRerun": true,
-        "hasSubtitles": false,
+        "hasSubtitles": true,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
         "ageRating": 15
@@ -4605,6 +4717,38 @@
     },
     {
       "day": "월",
+      "time": "15:30",
+      "sheet": "연예오락채널",
+      "channel": "코미디TV",
+      "title": "냉장고를 부탁해 since 2014 87회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": false,
+        "hasSubtitles": false,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
+      "time": "15:31",
+      "sheet": "연예오락채널",
+      "channel": "MBC every1",
+      "title": "놀면 뭐하니? <95 MBC 서울가요제> 355회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
       "time": "15:35",
       "sheet": "지상파",
       "channel": "EBS1",
@@ -4633,6 +4777,22 @@
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
         "ageRating": null
+      }
+    },
+    {
+      "day": "월",
+      "time": "15:45",
+      "sheet": "연예오락채널",
+      "channel": "KBS joy",
+      "title": "차트를 달리는 남자 513회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": false,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
       }
     },
     {
@@ -4671,8 +4831,8 @@
       "day": "월",
       "time": "15:50",
       "sheet": "연예오락채널",
-      "channel": "KBS joy",
-      "title": "차트를 달리는 남자 507회",
+      "channel": "JTBC2",
+      "title": "[첫 방송]신의 구슬 1회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -4688,7 +4848,7 @@
       "time": "15:50",
       "sheet": "종합편성",
       "channel": "채널A",
-      "title": "탐정들의 영업비밀 스페셜 138회",
+      "title": "탐정들의 영업비밀 스페셜 139회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -4717,42 +4877,10 @@
     },
     {
       "day": "월",
-      "time": "15:57",
-      "sheet": "연예오락채널",
-      "channel": "E채널",
-      "title": "굿파트너 2 4회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "15:59",
-      "sheet": "연예오락채널",
-      "channel": "JTBC2",
-      "title": "[서경석X정준하]아는 형님 553회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": false,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
       "time": "16:00",
       "sheet": "연예오락채널",
       "channel": "CH W",
-      "title": "W랭귀지 - 일본어 391회",
+      "title": "반숙남녀 3회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -4760,7 +4888,7 @@
         "hasSubtitles": false,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
-        "ageRating": 12
+        "ageRating": 15
       }
     },
     {
@@ -4784,7 +4912,7 @@
       "time": "16:00",
       "sheet": "종합편성",
       "channel": "JTBC",
-      "title": "이토록 위대한 몸 15회",
+      "title": "입만 살았네 41회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -4864,23 +4992,7 @@
       "time": "16:00",
       "sheet": "종합편성",
       "channel": "TV 조선",
-      "title": "미스트롯 포유 스페셜 1회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
-        "hasAudioDescription": true,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "16:02",
-      "sheet": "연예오락채널",
-      "channel": "MBC every1",
-      "title": "나 혼자 산다 675회",
+      "title": "미스트롯 포유 27회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -4909,15 +5021,15 @@
     },
     {
       "day": "월",
-      "time": "16:10",
+      "time": "16:15",
       "sheet": "연예오락채널",
-      "channel": "O tvN",
-      "title": "아는 와이프 2회",
+      "channel": "tvN",
+      "title": "기프트 1회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
         "isRerun": true,
-        "hasSubtitles": true,
+        "hasSubtitles": false,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
         "ageRating": 15
@@ -4941,15 +5053,15 @@
     },
     {
       "day": "월",
-      "time": "16:25",
+      "time": "16:20",
       "sheet": "연예오락채널",
-      "channel": "코미디TV",
-      "title": "오늘부터 운동뚱 67회",
+      "channel": "O tvN",
+      "title": "아는 와이프 15회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
         "isRerun": true,
-        "hasSubtitles": false,
+        "hasSubtitles": true,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
         "ageRating": 15
@@ -5008,7 +5120,7 @@
       "time": "16:40",
       "sheet": "지상파",
       "channel": "EBS1",
-      "title": "한글용사 아이야 14회",
+      "title": "한글용사 아이야 15회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -5040,7 +5152,7 @@
       "time": "16:55",
       "sheet": "지상파",
       "channel": "EBS1",
-      "title": "한글용사 아이야 13회",
+      "title": "한글용사 아이야 14회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -5069,26 +5181,10 @@
     },
     {
       "day": "월",
-      "time": "16:58",
-      "sheet": "연예오락채널",
-      "channel": "MBC every1",
-      "title": "전지적 참견 시점 426회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
       "time": "17:00",
       "sheet": "연예오락채널",
       "channel": "CH W",
-      "title": "미션 화이트 프로젝트 35회",
+      "title": "미션 화이트 프로젝트 37회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -5136,7 +5232,7 @@
       "time": "17:00",
       "sheet": "연예오락채널",
       "channel": "KBS joy",
-      "title": "이십세기 힛-트쏭 341회",
+      "title": "이십세기 힛-트쏭 342회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -5181,18 +5277,34 @@
     },
     {
       "day": "월",
-      "time": "17:05",
+      "time": "17:01",
       "sheet": "연예오락채널",
-      "channel": "tvN",
-      "title": "100일의 거짓말 16회",
+      "channel": "MBC every1",
+      "title": "전지적 참견 시점 427회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
         "isRerun": true,
-        "hasSubtitles": false,
+        "hasSubtitles": true,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
         "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
+      "time": "17:03",
+      "sheet": "연예오락채널",
+      "channel": "E채널",
+      "title": "유 퀴즈 온 더 블럭 358회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": null
       }
     },
     {
@@ -5261,15 +5373,15 @@
     },
     {
       "day": "월",
-      "time": "17:10",
+      "time": "17:12",
       "sheet": "연예오락채널",
-      "channel": "코미디TV",
-      "title": "나 혼자 산다 633회",
+      "channel": "JTBC2",
+      "title": "[안보현X이성민]신의 구슬 2회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
         "isRerun": true,
-        "hasSubtitles": false,
+        "hasSubtitles": true,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
         "ageRating": 15
@@ -5325,38 +5437,6 @@
     },
     {
       "day": "월",
-      "time": "17:22",
-      "sheet": "연예오락채널",
-      "channel": "JTBC2",
-      "title": "[성시경]냉장고를 부탁해 since 2014 99회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": false,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "17:26",
-      "sheet": "연예오락채널",
-      "channel": "E채널",
-      "title": "나 혼자 산다 628회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
       "time": "17:30",
       "sheet": "지상파",
       "channel": "KBS1",
@@ -5376,7 +5456,7 @@
       "time": "17:30",
       "sheet": "지상파",
       "channel": "MBC",
-      "title": "가족관계증명서 90회",
+      "title": "가족관계증명서 94회",
       "metadata": {
         "videoQuality": "UHD",
         "isLive": false,
@@ -5405,14 +5485,14 @@
     },
     {
       "day": "월",
-      "time": "17:35",
+      "time": "17:30",
       "sheet": "연예오락채널",
-      "channel": "O tvN",
-      "title": "아는 와이프 3회",
+      "channel": "코미디TV",
+      "title": "콩콩팡팡(콩 심은 데 콩 나서 웃음팡 행복팡 해외탐방) 3회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
-        "isRerun": true,
+        "isRerun": false,
         "hasSubtitles": true,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
@@ -5424,7 +5504,7 @@
       "time": "17:40",
       "sheet": "종합편성",
       "channel": "MBN",
-      "title": "더 펀치 93회",
+      "title": "더 펀치 98회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": true,
@@ -5449,6 +5529,22 @@
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
         "ageRating": null
+      }
+    },
+    {
+      "day": "월",
+      "time": "17:50",
+      "sheet": "연예오락채널",
+      "channel": "O tvN",
+      "title": "아는 와이프 16회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
       }
     },
     {
@@ -5485,10 +5581,26 @@
     },
     {
       "day": "월",
+      "time": "17:55",
+      "sheet": "연예오락채널",
+      "channel": "tvN",
+      "title": "기프트 2회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": false,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
       "time": "18:00",
       "sheet": "연예오락채널",
       "channel": "CH W",
-      "title": "W 일본어 캠프 323회",
+      "title": "W 일본어 캠프 391회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -5600,7 +5712,7 @@
       "time": "18:25",
       "sheet": "연예오락채널",
       "channel": "KBS joy",
-      "title": "더 시즌즈-성시경의 고막남친 33회",
+      "title": "더 시즌즈-성시경의 고막남친 34회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -5662,6 +5774,22 @@
     {
       "day": "월",
       "time": "18:35",
+      "sheet": "연예오락채널",
+      "channel": "JTBC2",
+      "title": "[100회특집-안세영]냉장고를 부탁해 since 2014 100회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": false,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
+      "time": "18:35",
       "sheet": "지상파",
       "channel": "KBS2",
       "title": "2TV 생생정보",
@@ -5709,10 +5837,10 @@
     },
     {
       "day": "월",
-      "time": "18:46",
+      "time": "18:49",
       "sheet": "연예오락채널",
       "channel": "MBC every1",
-      "title": "나 혼자 산다 675회",
+      "title": "나 혼자 산다 676회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -5757,26 +5885,10 @@
     },
     {
       "day": "월",
-      "time": "18:55",
-      "sheet": "연예오락채널",
-      "channel": "코미디TV",
-      "title": "냉장고를 부탁해 since 2014 86회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": false,
-        "hasSubtitles": false,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
       "time": "19:00",
       "sheet": "연예오락채널",
       "channel": "CH W",
-      "title": "W 일본어 캠프 324회",
+      "title": "W 일본어 캠프 392회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -5856,7 +5968,7 @@
       "time": "19:00",
       "sheet": "종합편성",
       "channel": "TV 조선",
-      "title": "우리동네 건강왕 148회",
+      "title": "우리동네 건강왕 149회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -5872,7 +5984,7 @@
       "time": "19:00",
       "sheet": "연예오락채널",
       "channel": "tvN",
-      "title": "원더픽 11회",
+      "title": "원더픽 12회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -5904,7 +6016,7 @@
       "time": "19:05",
       "sheet": "지상파",
       "channel": "MBC",
-      "title": "가족관계증명서 91회",
+      "title": "가족관계증명서 95회",
       "metadata": {
         "videoQuality": "UHD",
         "isLive": false,
@@ -5919,24 +6031,8 @@
       "day": "월",
       "time": "19:10",
       "sheet": "연예오락채널",
-      "channel": "E채널",
-      "title": "유 퀴즈 온 더 블럭 357회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": null
-      }
-    },
-    {
-      "day": "월",
-      "time": "19:10",
-      "sheet": "연예오락채널",
       "channel": "O tvN",
-      "title": "원더픽 11회",
+      "title": "원더픽 12회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -5951,13 +6047,13 @@
       "day": "월",
       "time": "19:11",
       "sheet": "연예오락채널",
-      "channel": "JTBC2",
-      "title": "[손석구X흑백빅매치]냉장고를 부탁해 since 2014 7회",
+      "channel": "E채널",
+      "title": "놀면 뭐하니? 345회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
         "isRerun": true,
-        "hasSubtitles": false,
+        "hasSubtitles": true,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
         "ageRating": 15
@@ -5993,6 +6089,22 @@
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": true,
         "ageRating": null
+      }
+    },
+    {
+      "day": "월",
+      "time": "19:30",
+      "sheet": "연예오락채널",
+      "channel": "코미디TV",
+      "title": "맛있는 녀석들 592회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": false,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
       }
     },
     {
@@ -6080,7 +6192,7 @@
       "time": "19:50",
       "sheet": "지상파",
       "channel": "KBS2",
-      "title": "일일드라마 욕망의 덫 68회",
+      "title": "일일드라마 욕망의 덫 73회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -6112,7 +6224,7 @@
       "time": "20:00",
       "sheet": "연예오락채널",
       "channel": "CH W",
-      "title": "W 일본어 캠프 325회",
+      "title": "W 일본어 캠프 393회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -6128,7 +6240,7 @@
       "time": "20:00",
       "sheet": "종합편성",
       "channel": "JTBC",
-      "title": "내 아내의 속사정 5회",
+      "title": "내 아내의 속사정 6회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -6144,7 +6256,7 @@
       "time": "20:00",
       "sheet": "연예오락채널",
       "channel": "KBS joy",
-      "title": "무엇이든 물어보살 392회",
+      "title": "무엇이든 물어보살 393회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -6160,7 +6272,7 @@
       "time": "20:00",
       "sheet": "종합편성",
       "channel": "TV 조선",
-      "title": "다시 사는 이야기 기사회생 183회",
+      "title": "다시 사는 이야기 기사회생 184회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -6176,7 +6288,7 @@
       "time": "20:00",
       "sheet": "종합편성",
       "channel": "채널A",
-      "title": "건강한 식당 39회",
+      "title": "건강한 식당 40회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -6192,7 +6304,7 @@
       "time": "20:10",
       "sheet": "종합편성",
       "channel": "MBN",
-      "title": "바디인사이트 60회",
+      "title": "바디인사이트 61회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -6224,7 +6336,7 @@
       "time": "20:10",
       "sheet": "연예오락채널",
       "channel": "tvN",
-      "title": "벌거벗은 세계사 282회",
+      "title": "벌거벗은 세계사 283회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -6233,6 +6345,22 @@
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
         "ageRating": 12
+      }
+    },
+    {
+      "day": "월",
+      "time": "20:15",
+      "sheet": "연예오락채널",
+      "channel": "O tvN",
+      "title": "서초동 10회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": false,
+        "hasAudioDescription": true,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
       }
     },
     {
@@ -6253,16 +6381,16 @@
     },
     {
       "day": "월",
-      "time": "20:20",
+      "time": "20:22",
       "sheet": "연예오락채널",
-      "channel": "O tvN",
-      "title": "서초동 1회",
+      "channel": "JTBC2",
+      "title": "[첫 방송]신의 구슬 1회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
         "isRerun": true,
         "hasSubtitles": true,
-        "hasAudioDescription": true,
+        "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
         "ageRating": 15
       }
@@ -6288,7 +6416,7 @@
       "time": "20:30",
       "sheet": "지상파",
       "channel": "KBS1",
-      "title": "일일드라마 엄마가 미쳤어요 46회",
+      "title": "일일드라마 엄마가 미쳤어요 50회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -6317,10 +6445,10 @@
     },
     {
       "day": "월",
-      "time": "20:33",
+      "time": "20:36",
       "sheet": "연예오락채널",
       "channel": "MBC every1",
-      "title": "히든 아이 112회",
+      "title": "히든 아이 113회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -6366,6 +6494,22 @@
     {
       "day": "월",
       "time": "20:40",
+      "sheet": "연예오락채널",
+      "channel": "E채널",
+      "title": "솔로라서2 1회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": false,
+        "hasSubtitles": false,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
+      "time": "20:40",
       "sheet": "지상파",
       "channel": "OBS 경인TV",
       "title": "독특한 연예 뉴스",
@@ -6397,42 +6541,10 @@
     },
     {
       "day": "월",
-      "time": "20:55",
-      "sheet": "연예오락채널",
-      "channel": "코미디TV",
-      "title": "틈만나면 45회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": false,
-        "hasSubtitles": false,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "20:56",
-      "sheet": "연예오락채널",
-      "channel": "JTBC2",
-      "title": "[성시경]냉장고를 부탁해 since 2014 99회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": false,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
       "time": "21:00",
       "sheet": "연예오락채널",
       "channel": "CH W",
-      "title": "W 일본어 캠프 326회",
+      "title": "W 일본어 캠프 394회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -6573,10 +6685,26 @@
     },
     {
       "day": "월",
+      "time": "21:05",
+      "sheet": "연예오락채널",
+      "channel": "코미디TV",
+      "title": "틈만나면 38회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": false,
+        "hasSubtitles": false,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
       "time": "21:10",
       "sheet": "지상파",
       "channel": "EBS2",
-      "title": "EBS 스페이스 공감 1728회",
+      "title": "EBS 스페이스 공감 1729회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -6592,7 +6720,7 @@
       "time": "21:10",
       "sheet": "종합편성",
       "channel": "MBN",
-      "title": "나는 자연인이다 737회",
+      "title": "나는 자연인이다 738회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -6605,31 +6733,15 @@
     },
     {
       "day": "월",
-      "time": "21:15",
+      "time": "21:20",
       "sheet": "연예오락채널",
       "channel": "KBS joy",
-      "title": "무엇이든 물어보살 392회",
+      "title": "무엇이든 물어보살 393회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
         "isRerun": true,
         "hasSubtitles": false,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "21:22",
-      "sheet": "연예오락채널",
-      "channel": "E채널",
-      "title": "놀면 뭐하니? 344회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
         "ageRating": 15
@@ -6669,10 +6781,42 @@
     },
     {
       "day": "월",
+      "time": "21:40",
+      "sheet": "연예오락채널",
+      "channel": "O tvN",
+      "title": "서초동 11회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": false,
+        "hasAudioDescription": true,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
+      "time": "21:42",
+      "sheet": "연예오락채널",
+      "channel": "JTBC2",
+      "title": "[안보현X이성민]신의 구슬 2회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
       "time": "21:50",
       "sheet": "종합편성",
       "channel": "JTBC",
-      "title": "냉장고를 부탁해 since 2014 99회",
+      "title": "신의 구슬 1회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -6701,26 +6845,10 @@
     },
     {
       "day": "월",
-      "time": "21:55",
-      "sheet": "연예오락채널",
-      "channel": "O tvN",
-      "title": "서초동 2회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
-        "hasAudioDescription": true,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
       "time": "22:00",
       "sheet": "연예오락채널",
       "channel": "CH W",
-      "title": "밤의 이정표 3회",
+      "title": "밤의 이정표 5회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -6784,7 +6912,7 @@
       "time": "22:00",
       "sheet": "종합편성",
       "channel": "TV 조선",
-      "title": "어른왕자 1부 1회",
+      "title": "어른왕자 1부 2회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -6800,7 +6928,7 @@
       "time": "22:00",
       "sheet": "연예오락채널",
       "channel": "tvN",
-      "title": "[TV 최초!] 데드풀과 울버린",
+      "title": "두번째 시그널 1회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -6808,7 +6936,7 @@
         "hasSubtitles": false,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
-        "ageRating": 19
+        "ageRating": 15
       }
     },
     {
@@ -6816,7 +6944,7 @@
       "time": "22:00",
       "sheet": "종합편성",
       "channel": "채널A",
-      "title": "탐정들의 영업비밀 139회",
+      "title": "탐정들의 영업비밀 140회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -6832,7 +6960,7 @@
       "time": "22:05",
       "sheet": "지상파",
       "channel": "EBS2",
-      "title": "클래스 e 3강 당신의 프롬프트는 누구의 것인가요?>",
+      "title": "클래스 e 1강 세 살 관계, 여든까지 간다>",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -6848,7 +6976,7 @@
       "time": "22:20",
       "sheet": "연예오락채널",
       "channel": "KBS joy",
-      "title": "계약결혼 10회",
+      "title": "계약결혼 11회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -6862,9 +6990,9 @@
     {
       "day": "월",
       "time": "22:20",
-      "sheet": "종합편성",
-      "channel": "MBN",
-      "title": "빈칸채우기 12회",
+      "sheet": "연예오락채널",
+      "channel": "MBC every1",
+      "title": "계약 결혼 11회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -6877,10 +7005,10 @@
     },
     {
       "day": "월",
-      "time": "22:24",
-      "sheet": "연예오락채널",
-      "channel": "MBC every1",
-      "title": "계약 결혼 10회",
+      "time": "22:20",
+      "sheet": "종합편성",
+      "channel": "MBN",
+      "title": "특종세상 스페셜 270회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -6925,26 +7053,10 @@
     },
     {
       "day": "월",
-      "time": "22:35",
+      "time": "22:46",
       "sheet": "연예오락채널",
-      "channel": "코미디TV",
-      "title": "콩콩팡팡(콩 심은 데 콩 나서 웃음팡 행복팡 해외탐방) 1회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "22:42",
-      "sheet": "연예오락채널",
-      "channel": "JTBC2",
-      "title": "[대환장]이혼숙려캠프 110회",
+      "channel": "E채널",
+      "title": "솔로라서2 1회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -6976,7 +7088,7 @@
       "time": "22:50",
       "sheet": "지상파",
       "channel": "MBC",
-      "title": "옆자리 프란체스카 <2부>",
+      "title": "복면가왕:황금마스크 스페셜",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -6984,15 +7096,15 @@
         "hasSubtitles": true,
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
-        "ageRating": 15
+        "ageRating": 12
       }
     },
     {
       "day": "월",
-      "time": "22:54",
+      "time": "22:50",
       "sheet": "연예오락채널",
-      "channel": "E채널",
-      "title": "굿파트너 2 4회",
+      "channel": "코미디TV",
+      "title": "콩콩팡팡(콩 심은 데 콩 나서 웃음팡 행복팡 해외탐방) 3회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -7024,7 +7136,7 @@
       "time": "23:00",
       "sheet": "연예오락채널",
       "channel": "CH W",
-      "title": "준교수 타카츠키 아키라의 짐작 시즌1 5회",
+      "title": "준교수 타카츠키 아키라의 짐작 시즌1 7회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -7040,14 +7152,14 @@
       "time": "23:00",
       "sheet": "지상파",
       "channel": "KBS2",
-      "title": "2026 한.아세안 뮤직페스티벌",
+      "title": "아이 러브 스포츠",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
         "isRerun": false,
         "hasSubtitles": true,
         "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
+        "hasKoreanSignLanguage": true,
         "ageRating": null
       }
     },
@@ -7069,6 +7181,38 @@
     },
     {
       "day": "월",
+      "time": "23:00",
+      "sheet": "연예오락채널",
+      "channel": "tvN",
+      "title": "두번째 시그널 2회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": false,
+        "hasSubtitles": false,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
+      "time": "23:02",
+      "sheet": "연예오락채널",
+      "channel": "JTBC2",
+      "title": "[100회특집-안세영]냉장고를 부탁해 since 2014 100회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": false,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
       "time": "23:05",
       "sheet": "지상파",
       "channel": "EBS2",
@@ -7085,10 +7229,42 @@
     },
     {
       "day": "월",
+      "time": "23:05",
+      "sheet": "연예오락채널",
+      "channel": "O tvN",
+      "title": "서초동 12회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": false,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
+      "time": "23:10",
+      "sheet": "종합편성",
+      "channel": "JTBC",
+      "title": "신의 구슬 2회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": false,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
       "time": "23:20",
       "sheet": "지상파",
       "channel": "EBS2",
-      "title": "EBS 명강 _5강 증기기관>",
+      "title": "EBS 명강 _9강 자동 인형>",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -7102,25 +7278,9 @@
     {
       "day": "월",
       "time": "23:20",
-      "sheet": "연예오락채널",
-      "channel": "O tvN",
-      "title": "나의 유죄인간 1회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": false,
-        "hasAudioDescription": true,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "23:20",
       "sheet": "종합편성",
       "channel": "TV 조선",
-      "title": "어른왕자 2부 1회",
+      "title": "어른왕자 2부 2회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -7133,10 +7293,26 @@
     },
     {
       "day": "월",
+      "time": "23:25",
+      "sheet": "지상파",
+      "channel": "KBS2",
+      "title": "스모킹 건",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
       "time": "23:30",
       "sheet": "종합편성",
       "channel": "MBN",
-      "title": "알토란 스페셜 379회",
+      "title": "알토란 스페셜 380회",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -7168,7 +7344,7 @@
       "time": "23:45",
       "sheet": "지상파",
       "channel": "EBS1",
-      "title": "위대한 수업, 그레이트 마인즈 2강 AI는 어떻게 생각하는 법을 배웠나>",
+      "title": "위대한 수업, 그레이트 마인즈 2강 전쟁은 어떻게 헌법을 퍼뜨렸나>",
       "metadata": {
         "videoQuality": "HD",
         "isLive": false,
@@ -7197,54 +7373,6 @@
     },
     {
       "day": "월",
-      "time": "23:50",
-      "sheet": "종합편성",
-      "channel": "JTBC",
-      "title": "이혼숙려캠프 110회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": false,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "23:50",
-      "sheet": "연예오락채널",
-      "channel": "KBS joy",
-      "title": "계약결혼 10회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": false,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
-      "time": "23:52",
-      "sheet": "연예오락채널",
-      "channel": "MBC every1",
-      "title": "계약 결혼 10회",
-      "metadata": {
-        "videoQuality": "HD",
-        "isLive": false,
-        "isRerun": true,
-        "hasSubtitles": true,
-        "hasAudioDescription": false,
-        "hasKoreanSignLanguage": false,
-        "ageRating": 15
-      }
-    },
-    {
-      "day": "월",
       "time": "23:55",
       "sheet": "지상파",
       "channel": "EBS2",
@@ -7257,6 +7385,38 @@
         "hasAudioDescription": false,
         "hasKoreanSignLanguage": false,
         "ageRating": null
+      }
+    },
+    {
+      "day": "월",
+      "time": "23:55",
+      "sheet": "연예오락채널",
+      "channel": "KBS joy",
+      "title": "계약결혼 11회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": false,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
+      }
+    },
+    {
+      "day": "월",
+      "time": "23:57",
+      "sheet": "연예오락채널",
+      "channel": "MBC every1",
+      "title": "계약 결혼 11회",
+      "metadata": {
+        "videoQuality": "HD",
+        "isLive": false,
+        "isRerun": true,
+        "hasSubtitles": true,
+        "hasAudioDescription": false,
+        "hasKoreanSignLanguage": false,
+        "ageRating": 15
       }
     },
     {
